@@ -6,4 +6,4 @@ app = FastAPI()
 
 @app.get("/", response_class=HTMLResponse)
 def home():
-    return f"<h1>HTML</h1>"
+    return {"message":"Hello World!"}
